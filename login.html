@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO básico -->
+    <title>Conecta2 | Amistades en Chile</title>
+    <meta name="description"
+        content="Accede a la plataforma de Conecta2 y conecta con personas en un espacio de apoyo, crecimiento y colaboración." />
+    <meta name="keywords" content="Conecta2, comunidad, apoyo, colaboración, login" />
+    <meta name="author" content="Miguel Andrades" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="./public/images/logo.png" type="image/x-icon" />
+
+    <!-- Redes sociales (Open Graph) -->
+    <meta property="og:title" content="Conecta2" />
+    <meta property="og:description" content="Únete a Conecta2, un espacio de encuentro y colaboración." />
+    <meta property="og:image" content="./public/images/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.conecta2.cl" />
+
+    <!-- Estilos Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+
+    <!-- Apple Touch Icon (opcional) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./public/images/logo.png" />
+
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href='https://unpkg.com/boxicons@2.1.4/dist/boxicons.js' rel='stylesheet'>
+    <link rel="stylesheet" href="./public/css/login.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="content">
+        <form action="" id="form-login" class="text-center justify-content-center">
+
+            <img src="./public/images/logo_sin_fondo.png" alt="Logo Conecta2" class="logo mx-auto mb-4 w-32">
+
+            <h2>Login</h2>
+
+            <div class="input-box">
+                <input type="password" id="password" placeholder="Password" required autocomplete="new-password" />
+                <i class="ri-eye-off-fill toggle-password" id="togglePassword"></i>
+            </div>
+
+            <button type="submit" class="btnn">Conectarse</button>
+            <div class="button">
+                <a href="https://www.facebook.com/share/g/1BTLSWbcy8/" target="_blank"
+                    class="text-white-400 hover:text-white"><i class='bx bxl-facebook-square text-2xl'></i></a>
+                <a href="https://www.instagram.com/comunidadconecta2/" target="_blank"
+                    class="text-white-400 hover:text-white"><i class='bx bxl-instagram-alt text-2xl'></i></a>
+
+                <a href="https://www.tiktok.com/@therialfriends?lang=es-419" target="_blank"
+                    class="text-white-400 hover:text-white"><i class='bx bxl-tiktok text-2xl'></i></a>
+            </div>
+
+            <!-- 🔙 Botón para volver al inicio -->
+            <div class="mt-6">
+                <a href="index.html" class="btn-return">Volver a la página principal</a>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="./public/js/login.js"></script>
+
+</html>

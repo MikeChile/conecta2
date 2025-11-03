@@ -1,0 +1,320 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO básico -->
+    <title>Conecta2 | Amistades en Chile</title>
+    <meta name="description"
+        content="Accede a la plataforma de Conecta2 y conecta con personas en un espacio de apoyo, crecimiento y colaboración." />
+    <meta name="keywords" content="Conecta2, comunidad, apoyo, colaboración, login" />
+    <meta name="author" content="Miguel Andrades" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="./public/images/logo.png" type="image/x-icon" />
+
+    <!-- Redes sociales (Open Graph) -->
+    <meta property="og:title" content="Conecta2" />
+    <meta property="og:description" content="Únete a Conecta2, un espacio de encuentro y colaboración." />
+    <meta property="og:image" content="./public/images/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.conecta2.cl" />
+
+    <!-- Estilos Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+
+    <!-- Apple Touch Icon (opcional) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./public/images/logo.png" />
+
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href='https://unpkg.com/boxicons@2.1.4/dist/boxicons.js' rel='stylesheet'>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <link href="./public/css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div id="loader" class="fixed inset-0 flex items-center justify-center z-50">
+        <img src="./public/images/logo_sin_fondo.png" alt="Logo Conecta2"
+            class="h-24 animate-pulse transition-opacity duration-1000">
+    </div>
+
+    <!-- Header -->
+    <header class="relative h-screen w-full overflow-hidden">
+
+        <!-- NAVBAR -->
+        <nav id="navbar" class="fixed top-0 left-0 w-full z-40 transition duration-300 bg-transparent">
+            <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-center text-white relative">
+
+                <!-- Enlaces combinados + logo al centro -->
+                <div class="flex items-center gap-10">
+                    <!-- Enlaces izquierda -->
+                    <div class="flex gap-4">
+                        <a href="#eventos" class="nav-link text-white hover:text-blue-400 transition">Eventos</a>
+                        <a href="#comunidad" class="nav-link text-white hover:text-blue-400 transition">Comunidad</a>
+                    </div>
+
+                    <!-- Logo centro -->
+                    <div class="flex-shrink-0 px-4">
+                        <img src="./public/images/logo_sin_fondo.png" alt="Logo Conecta2" class="h-12">
+                    </div>
+
+                    <!-- Enlaces derecha -->
+                    <div class="flex gap-4">
+                        <a href="whatsapp" class="nav-link text-white hover:text-blue-400 transition">Registro</a>
+                        <a href="login.html" class="nav-link text-white hover:text-blue-400 transition">Login</a>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+
+        <!-- Capa oscura sobre el video -->
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+        <!-- Contenido centrado -->
+        <div class="relative z-10 flex flex-col justify-center items-center text-center h-full px-4">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Conecta2: Conecta, Comparte y Crece
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-xl">
+                En esta comunidad encontrarás risas, conversaciones, actividades y la libertad de ser tú mismo, porque
+                un
+                Espartano nunca deja atras otro espartano.
+            </p>
+            <a href="https://forms.gle/47s5NLoQsJ9VdJTk8" target="_blank"
+                class="inline-block bg-c2 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-300">
+                Únete al grupo de WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <section id="eventos" class="py-5 bg-light">
+        <div class="container">
+            <div class="max-w-7xl mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">Próximos Eventos</h2>
+                <div class="row align-items-start">
+
+                    <!-- Calendario de Google -->
+                    <div class="col-12 mb-4 mb-md-0">
+                        <div class="calendar-container shadow-sm rounded overflow-hidden">
+                            <iframe
+                                src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=America%2FSantiago&showPrint=0&showTz=0&src=ZDQ4NjBjMWY2YTRjN2Q4YTA4NzJhYWU1ZWQ3YWU1OWQ4OTk1YjNkZGEyYWFmODQ2ZTA0N2M4N2QwNmZmYWYyYkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%237986cb"
+                                style="border-width:0; width:100%;" height="600" frameborder="0"
+                                scrolling="no"></iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Comunidad -->
+    <section id="comunidad" class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 text-gray-800">Nuestra Comunidad</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 text-lg leading-relaxed mb-8">
+                En Conecta2 fomentamos la unión, la amistad y el crecimiento personal a través de experiencias reales,
+                actividades únicas y un fuerte espíritu de equipo.
+            </p>
+
+            <!-- Tres cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
+
+                <!-- Misión -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <h3 class="text-xl font-semibold mb-3 text-blue-600">Nuestra Misión</h3>
+                    <p class="text-gray-600">
+                        Facilitar la conexión entre personas en Chile que buscan compartir, aprender y crear lazos
+                        significativos.
+                        Creemos que cada encuentro puede generar un impacto positivo en la vida de alguien.
+                    </p>
+                </div>
+
+                <!-- Espartanos -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <h3 class="text-xl font-semibold mb-3 text-blue-600">Los Espartanos</h3>
+                    <p class="text-gray-600">
+                        Nos llamamos <strong>Espartanos</strong> porque valoramos la fuerza del trabajo en equipo, la
+                        disciplina y la
+                        resiliencia. En Conecta2, todos luchamos juntos por mantener viva la energía de la comunidad.
+                    </p>
+                </div>
+
+                <!-- Eventos -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                    <h3 class="text-xl font-semibold mb-3 text-blue-600">Eventos y Actividades</h3>
+                    <p class="text-gray-600">
+                        Organizamos dinámicas, encuentros y eventos temáticos para fortalecer los vínculos entre los
+                        miembros.
+                        Cada experiencia es una oportunidad para divertirse y crecer.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de Comunidad -->
+    <section id="galeria" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-10 text-gray-800">Galería de Momentos</h2>
+
+            <section class="gallery-box py-5 text-center">
+                <h2 class="text-3xl font-bold mb-4">Galería Conecta2</h2>
+
+                <ul class="gallery-list">
+                    <li><img src="./public/images/tiktok.jpeg" alt="Evento 1"></li>
+                    <li><img src="./public/images/asado.jpeg" alt="Evento 2"></li>
+                    <li><img src="./public/images/asado-2.jpeg" alt="Evento 3"></li>
+                    <li><img src="./public/images/asado-3.jpeg" alt="Evento 4"></li>
+                    <li><img src="./public/images/asado-4.jpeg" alt="Evento 5"></li>
+                </ul>
+
+                <!-- Lightbox -->
+                <div id="lightbox" class="lightbox">
+                    <span class="close">&times;</span>
+                    <img class="lightbox-img" src="" alt="Imagen ampliada">
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+
+    <!-- Sección WhatsApp -->
+    <section id="whatsapp" class="py-20 bg-blue-50">
+        <div class="max-w-6xl mx-auto px-6 md:flex md:items-center md:justify-between gap-10">
+
+            <!-- Texto + Estadísticas -->
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-4xl font-extrabold text-blue-700 mb-4">Nuestra Comunidad en WhatsApp</h2>
+                <p class="text-gray-700 text-lg mb-8 max-w-md">
+                    Únete a nuestros grupos de WhatsApp y forma parte de una comunidad activa, cercana y con ganas de
+                    compartir. ¡Ya somos cientos!
+                </p>
+
+                <!-- Estadísticas -->
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="bg-white shadow rounded p-4">
+                        <p class="text-3xl font-bold text-blue-600">8</p>
+                        <p class="text-sm text-gray-600">Grupos activos</p>
+                    </div>
+                    <div class="bg-white shadow rounded p-4">
+                        <p class="text-3xl font-bold text-blue-600">140+</p>
+                        <p class="text-sm text-gray-600">Personas conectadas</p>
+                    </div>
+                    <div class="bg-white shadow rounded p-4">
+                        <p class="text-3xl font-bold text-blue-600">0</p>
+                        <p class="text-sm text-gray-600">Juntas masivas</p>
+                    </div>
+                    <div class="bg-white shadow rounded p-4">
+                        <p class="text-3xl font-bold text-blue-600">4</p>
+                        <p class="text-sm text-gray-600">Eventos realizados</p>
+                    </div>
+                </div>
+
+                <!-- Botón de registro -->
+                <a href="https://forms.gle/47s5NLoQsJ9VdJTk8" target="_blank"
+                    class="inline-flex items-center px-6 py-3 bg-blue-600 text-white rounded-lg text-lg hover:bg-blue-700 transition">
+                    <i class='bx bxl-whatsapp text-2xl mr-2'></i>
+                    Unirme a Conecta2
+                </a>
+            </div>
+
+            <!-- video-->
+            <div class="md:w-1/2 mt-10 md:mt-0">
+                <video src="./public/videos/asado.mp4"></video>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-c2 text-gray-200 py-10">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+
+            <!-- Logo + Descripción -->
+            <div>
+                <img src="./public/images/logo_sin_fondo.png" alt="Conecta2" class="h-14 mb-4">
+                <p class="text-sm leading-relaxed">
+                    Somos una comunidad de apoyo, amistad y crecimiento para personas de todas las edades. Te
+                    acompañamos en todas tus etapas.
+                </p>
+            </div>
+
+            <!-- Enlaces -->
+            <div>
+                <h4 class="font-semibold text-lg mb-3">Enlaces útiles</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#eventos" class="hover:text-blue-400">Eventos</a></li>
+                    <li><a href="#comunidad" class="hover:text-blue-400">Comunidad</a></li>
+                    <li><a href="#eventos" class="hover:text-blue-400">Eventos</a></li>
+                    <li><a href="#registro" class="hover:text-blue-400">Registro</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacto -->
+            <div>
+                <h4 class="font-semibold text-lg mb-3">Contáctanos</h4>
+                <p class="text-sm">📧 comunidadconectados@gmail.com</p>
+                <p class="text-sm mt-1">📍 Chile - Online & Presencial</p>
+                <div class="flex gap-4 mt-4">
+                    <a href="https://www.facebook.com/share/g/1BTLSWbcy8/" target="_blank"
+                        class="text-white-400 hover:text-white"><i class='bx bxl-facebook-square text-2xl'></i></a>
+                    <a href="https://www.instagram.com/comunidadconecta2/" target="_blank"
+                        class="text-white-400 hover:text-white"><i class='bx bxl-instagram-alt text-2xl'></i></a>
+
+                    <a href="https://www.tiktok.com/@therialfriends?lang=es-419" target="_blank"
+                        class="text-white-400 hover:text-white"><i class='bx bxl-tiktok text-2xl'></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center text-sm mt-10 border-t border-gray-700 pt-4">
+            © 2025 Conecta2. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="./public/js/main.js"></script>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            const links = document.querySelectorAll('.nav-link');
+
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-c2', 'shadow-lg');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('bg-c2', 'shadow-lg');
+                navbar.classList.add('bg-transparent');
+            }
+        });
+
+        // Evita scroll durante la carga
+        document.body.classList.add("loading");
+
+        // Espera 2 segundos y oculta el loader
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                const loader = document.getElementById("loader");
+                loader.classList.add("fade-out");
+                document.body.classList.remove("loading");
+                setTimeout(() => loader.remove(), 800); // Elimina el loader del DOM
+            }, 2000);
+        });
+    </script>
+
+</body>
+
+</html>

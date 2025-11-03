@@ -1,0 +1,189 @@
+/* Fuente global */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f9fa;
+  color: #333;
+}
+
+/* Logo */
+.logo {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+
+/* Colores personalizados */
+.text-primary {
+  color: #00b9d9 !important;
+}
+
+.bg-primary {
+  background-color: #00b9d9 !important;
+}
+
+footer {
+  background-color: #00b9d9;
+  color: white;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+}
+
+/* Tabla */
+.table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #00b9d9;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #4caf50;
+  color: white;
+}
+
+.table-responsive {
+  max-height: 500px; /* ajusta el alto según prefieras */
+  overflow-y: auto;
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Scrollbar personalizado dentro de la tabla */
+.table-responsive::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #0d6efd; /* color primario Bootstrap */
+  border-radius: 10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+  background: #0b5ed7;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+#resumen {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+#resumen .card {
+  flex: 1 1 200px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  -ms-border-radius: 15px;
+  -o-border-radius: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#resumen .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+#resumen .card .card-title {
+  font-weight: 600;
+}
+
+#resumen .total {
+  background: #4caf50;
+}
+
+#resumen .masculino {
+  background: #2196f3;
+}
+
+#resumen .femenino {
+  background: #e91e63;
+}
+
+#resumen h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+#resumen p {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Responsive heading */
+@media (max-width: 576px) {
+  header .logo {
+    height: 40px;
+    width: 40px;
+  }
+  h1 {
+    font-size: 1.25rem;
+  }
+}
+
+/* ==== ESTILO DE SCROLL PERSONALIZADO ==== */
+
+/* Navegadores WebKit (Chrome, Edge, Opera, Safari) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e6f9fc; /* color suave de fondo */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00bfe0, #009fbf);
+  border-radius: 10px;
+  border: 2px solid #e6f9fc;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #00d0f5, #00bfe0);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #00bfe0 #e6f9fc;
+}
+
+/* Suaviza el desplazamiento */
+html {
+  scroll-behavior: smooth;
+}
